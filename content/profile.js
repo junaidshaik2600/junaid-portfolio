@@ -30,12 +30,12 @@ SITE.profile = {
       "Trust & Safety background: applying policies, handling sensitive content and escalating complex cases."
     ] }
   ],
-  photo: "assets/img/junaid.webp",          // set to "" to hide
+  photo: "Assets/img/junaid.webp",          // set to "" to hide
   photoAlt: "Portrait of Junaid",
   // Resume download menu. One entry = a single button; two or more = a dropdown.
   resumes: [
-    { label: "Quality & Operations resume", file: "assets/doc/Junaid_Quality_Operations_Resume.pdf" },
-    { label: "IT & Development resume",     file: "assets/doc/Junaid_IT_Development_Resume.pdf" }
+    { label: "Quality & Operations resume", file: "Assets/doc/Junaid_Quality_Operations_Resume.pdf" },
+    { label: "IT & Development resume",     file: "Assets/doc/Junaid_IT_Development_Resume.pdf" }
   ],
   email: "shaikmohammadjunaid18@gmail.com",
   contactEndpoint: "",                      // see CONTACT_SETUP.md to enable your own free form
