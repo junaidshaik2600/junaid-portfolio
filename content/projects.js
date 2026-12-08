@@ -18,7 +18,7 @@ SITE.projects = [
     title: "Random Quote Generator",
     summary: "A JavaScript application that retrieves and displays quotes through a REST API.",
     status: "Personal project", category: "web", tech: ["JavaScript", "REST API", "HTML", "CSS"],
-    image: "assets/img/quote-generator.webp", imageAlt: "Screenshot of the Random Quote Generator",
+    image: "Assets/img/quote-generator.webp", imageAlt: "Screenshot of the Random Quote Generator",
     live: "https://junaidshaik2600.github.io/randomQuoteGenerator/",
     code: "https://github.com/junaidshaik2600/randomQuoteGenerator"
   },
@@ -26,7 +26,7 @@ SITE.projects = [
     title: "Memory Game: Color Sequence",
     summary: "An interactive browser game built with JavaScript event handling and CSS animations.",
     status: "Personal project", category: "web", tech: ["JavaScript", "CSS animations", "HTML"],
-    image: "assets/img/memory-game.webp", imageAlt: "Screenshot of the Memory Game",
+    image: "Assets/img/memory-game.webp", imageAlt: "Screenshot of the Memory Game",
     live: "https://junaidshaik2600.github.io/memory-game-color-sequence/",
     code: "https://github.com/junaidshaik2600/memory-game-color-sequence"
   },
@@ -34,7 +34,7 @@ SITE.projects = [
     title: "Interactive Drum Kit",
     summary: "An interactive drum kit built with DOM manipulation and the HTML5 Audio API, playable by keyboard and mouse.",
     status: "Personal project", category: "web", tech: ["JavaScript", "HTML5 Audio", "CSS"],
-    image: "assets/img/drum-kit.webp", imageAlt: "Screenshot of the Interactive Drum Kit",
+    image: "Assets/img/drum-kit.webp", imageAlt: "Screenshot of the Interactive Drum Kit",
     live: "https://junaidshaik2600.github.io/Drum-Kit-Project/",
     code: "https://github.com/junaidshaik2600/Drum-Kit-Project"
   },
