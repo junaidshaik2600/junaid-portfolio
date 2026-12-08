@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junaidshaik2600.github.io/junaid-portfolio/sitemap.xml

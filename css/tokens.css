@@ -1,0 +1,69 @@
+/* DESIGN TOKENS: change colors/fonts/spacing HERE only. Light is the base; dark overrides it. */
+:root {
+  --color-bg: #f7f8fc;
+  --color-surface: #ffffff;
+  --color-text: #11151f;
+  --color-text-muted: #4a5365;
+  --color-border: #e1e5ee;
+  --color-accent: #2f5bea;
+  --color-accent-2: #0d9488;
+  --color-on-accent: #ffffff;
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-error: #b91c1c;
+  --glow-1: rgba(47, 91, 234, 0.15);
+  --glow-2: rgba(13, 148, 136, 0.11);
+  --grid: rgba(17, 21, 31, 0.055);
+  color-scheme: light;
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 3rem;
+  --space-5: 5rem;
+  --radius: 16px;
+  --width: 70rem;
+  --speed: 180ms;
+  --z-header: 10;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #0a0d14;
+    --color-surface: #101521;
+    --color-text: #e9edf5;
+    --color-text-muted: #a1abbd;
+    --color-border: #222a3a;
+    --color-accent: #8aa4ff;
+    --color-accent-2: #4fd1c0;
+    --color-on-accent: #0a0d14;
+    --color-success: #4ade80;
+    --color-warning: #fbbf24;
+    --color-error: #f87171;
+    --glow-1: rgba(138, 164, 255, 0.20);
+    --glow-2: rgba(79, 209, 192, 0.13);
+    --grid: rgba(255, 255, 255, 0.045);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+    --color-bg: #0a0d14;
+    --color-surface: #101521;
+    --color-text: #e9edf5;
+    --color-text-muted: #a1abbd;
+    --color-border: #222a3a;
+    --color-accent: #8aa4ff;
+    --color-accent-2: #4fd1c0;
+    --color-on-accent: #0a0d14;
+    --color-success: #4ade80;
+    --color-warning: #fbbf24;
+    --color-error: #f87171;
+    --glow-1: rgba(138, 164, 255, 0.20);
+    --glow-2: rgba(79, 209, 192, 0.13);
+    --grid: rgba(255, 255, 255, 0.045);
+    color-scheme: dark;
+}

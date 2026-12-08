@@ -1,35 +1,33 @@
-___
-# Portfolio Website - Shaik Mohammad Junaid
+# Junaid's Portfolio
 
-## Overview
-Welcome to my personal portfolio website! As a passionate fresher in web development, this website serves as a platform to showcase my skills, projects, and achievements. I have created a clean and responsive design to present my work in a professional manner, highlighting my journey as I grow and develop in the world of software development.
+Plain HTML, CSS and JavaScript. No build step, no dependencies.
 
-## Features
-- **About Me:** A section dedicated to my background, skills, and career aspirations.
-- **Projects:** A showcase of my projects with detailed descriptions and links to live demos and code repositories.
-- **Resume:** An up-to-date resume available for download, highlighting my education, skills, and relevant experience.
-- **Contact:** A user-friendly way for visitors and potential employers to reach out to me directly.
+## Run it
+Double-click `index.html`, or use VS Code's Live Server. Nothing to install.
 
-## Technologies Used
-- **HTML5**: For creating the structure of the website.
-- **CSS3**: For styling and responsive design, ensuring the site looks great on all devices.
-- **JavaScript**: For enhancing interactivity and user experience.
-- **Version Control (Git/GitHub)**: For managing the code and versioning my website efficiently.
+## Where things live
+| To change | Edit |
+|---|---|
+| Name, headline, intro, about, the two audience cards, email, links, resume downloads, hero card, contact | `content/profile.js` |
+| Show/hide/reorder sections, "show all projects" limit | `content/profile.js` (`sections`, `settings`) |
+| Jobs, education, certifications | `content/experience.js` |
+| Skills and the filter tabs (IT / Quality & Ops) | `content/skills.js` (`tracks` on each group) |
+| Projects and project categories (web / qa / security) | `content/projects.js` |
+| What you're learning / where you're heading | `content/learning.js` |
+| Colors, fonts, spacing (light + dark) | `css/tokens.css` |
+| Layout and component styling | `css/styles.css` |
+| Page title / description / social preview / icons | top of `index.html` |
+| How sections are built | `js/render.js` (rarely needed) |
 
-## How to View the Website
-1. Visit the live version of my portfolio at [https://junaidshaik2600.github.io/junaid-portfolio/](#).
-2. Browse through different sections to learn more about my skills and projects.
-3. Feel free to download my resume or use the contact section to connect with me.
+## Deploy (GitHub Pages)
+Repo -> Settings -> Pages -> Deploy from branch -> `main` / root. Merging into `main` goes live in about a minute.
 
-## Future Enhancements
-- **Dynamic Content:** Implementing a blog section to share articles and experiences in web development.
-- **Skills Expansion:** Regularly updating the website with new skills and projects as I continue learning.
-- **Interactive Animations:** Adding animations to enhance the visual appeal of the website.
+## Troubleshooting
+- **Page is blank:** F12 -> Console. A red error is usually a missing comma or quote in the content file named in the error.
+- **A project/skill is missing:** the console shows `[content] ... skipped. Missing: ...`. Add that field.
+- **Image not showing:** check the path and upper/lower-case spelling; GitHub Pages is case-sensitive.
+- **Icon not showing in the tab:** hard refresh (Ctrl+Shift+R); browsers cache tab icons for a long time.
+- **Changes not visible online:** wait a minute, then hard refresh.
 
-## Acknowledgments
-This website is a continuous work in progress, and I'm constantly looking to improve and update it as I gain more experience and knowledge in the field of web development.
-
-## Feedback
-I welcome feedback and suggestions for improving my portfolio. If you have any ideas or comments, please feel free to reach out to me through the contact section on the website.
-
----
+Light/dark theme, mobile menu, scroll reveal and the hero checklist animation respect reduced-motion settings. No libraries.
+See `UPDATE_GUIDE.md` for step-by-step edits.

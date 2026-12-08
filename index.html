@@ -1,94 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./Assets/css/nav.css">
-    <link rel="stylesheet" href="./Assets/css/index.css" />
-    <link rel="icon" href="./Assets/img/logo.gif" type="image/icon type" />
-    <title>Junaid - Portfolio</title>
-  </head>
-    <body>
-        <header>
-            <nav>
-                <div class="left">Junaid's Portfolio</div> 
-                <div class="right" id="right"></div>
-            </nav>
-        </header>
-        <main>
-            <section class="firstSection">
-                <div class="leftSection">
-                    <div>Hi My name Is </div>
-                    <div><span>S.MD.Junaid</span>
-                        <div>And I am a</div>
-                    </div>
-                    <span id="element"></span>
-                    <div class="buttons">
-                        <a href="./Assets/doc/Resume.pdf" class="btn" download>Download Resume</a>
-                        <a href="https://github.com/junaidshaik2600" class="btn" target="_blank">Visit GitHub</a>
-                    </div>
-                </div>
-                <div class="rightSection">
-                  <!-- <img src="img/bg image.png" alt="bg image" /> -->
-                </div>
-            </section>
-            <hr />
-            <section class="secondSection">
-                <span class="text-gray"> I Am A Student & I Learned Things</span>
-                <hr class="work">
-                <div class="grid-container">
-                    <div class="bg-grid" >
-                        <div class="grid" id="grid"></div>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <div class="footer">
-                <a href="#">
-                <img src="./Assets/img/logo.gif" alt="My logo"></a>
-                <div class="footer-first">
-                    <h3>Junaid's Developer Portfolio</h3>
-                </div>
-                <div class="footer-second">
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="">About</a></li>
-                        <li><a href="">Servies</a></li>
-                        <li><a href="">Contact</a> </li>
-                    </ul>
-                </div>
-                <div class="footer-third">
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="">About</a></li>
-                        <li><a href="">Servies</a></li>
-                        <li><a href="">Contact</a> </li>
-                    </ul>
-                </div>
-                <div class="footer-fourth">
-                    <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="">About</a></li>
-                        <li><a href="">Servies</a></li>
-                        <li><a href="">Contact</a> </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-rights">
-              Copyright &#169; www.doimain-name.com | &#174; All rights reserved	
-            </div> 
-        </footer>
-        <script src="./Assets/js/nav.js"></script>
-        <script src="./Assets/js/index.js"></script>
-    </body>
-    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-        <script>
-            // typed script
-            let typed = new Typed("#element", {
-                strings: ["Java Developer", " And ", "Web Developer"],
-                typeSpeed: 180,
-            });
-            console.log("working")
-        </script>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Junaid Shaik | Quality, IT & Cybersecurity</title>
+  <meta name="description" content="Portfolio of Shaik Mohammad Junaid: quality and Trust & Safety operations at Wipro, JavaScript and React projects, and a growing focus on cybersecurity.">
+  <meta name="theme-color" content="#0a0d14">
+  <link rel="canonical" href="https://junaidshaik2600.github.io/junaid-portfolio/">
+  <meta property="og:title" content="Junaid Shaik | Quality, IT & Cybersecurity">
+  <meta property="og:description" content="Quality and operations experience with a software development foundation: skills, projects and contact details.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://junaidshaik2600.github.io/junaid-portfolio/">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    document.documentElement.classList.add("js");
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="#top" id="brand"></a>
+      <nav id="site-nav" aria-label="Main"><ul id="nav"></ul></nav>
+      <div class="tools">
+        <button id="theme" class="icon-btn" type="button" aria-label="Switch light or dark theme"><span aria-hidden="true">◐</span></button>
+        <button id="menu" class="icon-btn menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span aria-hidden="true">☰</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main"></main>
+  <footer class="site-footer"><div class="container foot" id="footer"></div></footer>
+  <noscript><p class="container">This site needs JavaScript. Email: shaikmohammadjunaid18@gmail.com</p></noscript>
+  <script src="content/profile.js"></script>
+  <script src="content/experience.js"></script>
+  <script src="content/skills.js"></script>
+  <script src="content/projects.js"></script>
+  <script src="content/learning.js"></script>
+  <script src="js/render.js"></script>
+</body>
 </html>
